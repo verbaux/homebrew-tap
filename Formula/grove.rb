@@ -5,21 +5,21 @@
 class Grove < Formula
   desc "Git worktree manager that handles the setup work"
   homepage "https://github.com/verbaux/grove"
-  version "0.18.0"
+  version "0.18.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/verbaux/grove/releases/download/v0.18.0/grove_0.18.0_darwin_amd64.tar.gz"
-      sha256 "166ff00b4d0c05104788ad24a2fe6c462418e67589bfb18bef5b25b51b747725"
+      url "https://github.com/verbaux/grove/releases/download/v0.18.1/grove_0.18.1_darwin_amd64.tar.gz"
+      sha256 "8b48a5bec0d113713a349081a40d5692029dcd285e0c8bd431e63080d68f528c"
 
       define_method(:install) do
         bin.install "grove"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/verbaux/grove/releases/download/v0.18.0/grove_0.18.0_darwin_arm64.tar.gz"
-      sha256 "ec73c4b45c8ccb46d72796f3c29b587939bd5c8bce3f36e35a2b36373cdabe40"
+      url "https://github.com/verbaux/grove/releases/download/v0.18.1/grove_0.18.1_darwin_arm64.tar.gz"
+      sha256 "394a4c6966f4b346a809ef3bdd6b65451936e22c4e823368aaddc1580fd57abb"
 
       define_method(:install) do
         bin.install "grove"
@@ -29,15 +29,15 @@ class Grove < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/verbaux/grove/releases/download/v0.18.0/grove_0.18.0_linux_amd64.tar.gz"
-      sha256 "55db1a1b60458b8f0003295e0888d906ec0a02d8793d434cd1a84e5fd1f2a6ef"
+      url "https://github.com/verbaux/grove/releases/download/v0.18.1/grove_0.18.1_linux_amd64.tar.gz"
+      sha256 "4e7c0cd19c802dfa0701e253b266a87f6ed4154c2420871dc4f882af399e13e5"
       define_method(:install) do
         bin.install "grove"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/verbaux/grove/releases/download/v0.18.0/grove_0.18.0_linux_arm64.tar.gz"
-      sha256 "c5c50a0608bf2987948247be05cc7c9bb4f10eb22aa4bbbfc594b33a4728007c"
+      url "https://github.com/verbaux/grove/releases/download/v0.18.1/grove_0.18.1_linux_arm64.tar.gz"
+      sha256 "46b9d787e9672264860596255998b895a427a454974c5d28f1467e99e9f182c3"
       define_method(:install) do
         bin.install "grove"
       end
